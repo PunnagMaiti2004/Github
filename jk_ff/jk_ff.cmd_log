@@ -1,0 +1,2 @@
+xst -intstyle ise -ifn "/home/punnag-maiti/Desktop/13000123063/jk_ff/jk_ff.xst" -ofn "/home/punnag-maiti/Desktop/13000123063/jk_ff/jk_ff.syr" 
+xst -intstyle ise -ifn "/home/punnag-maiti/Desktop/13000123063/jk_ff/jk_ff.xst" -ofn "/home/punnag-maiti/Desktop/13000123063/jk_ff/jk_ff.syr" 

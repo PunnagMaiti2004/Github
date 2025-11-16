@@ -1,0 +1,2 @@
+vhdl work "jk_ff.vhd"
+vhdl work "tb_jk_ff.vhd"

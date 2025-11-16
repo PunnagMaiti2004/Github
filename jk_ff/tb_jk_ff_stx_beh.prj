@@ -1,0 +1,2 @@
+vhdl isim_temp "jk_ff.vhd"
+vhdl isim_temp "tb_jk_ff.vhd"

@@ -1,0 +1,5 @@
+set -tmpdir "/home/punnag-maiti/Desktop/13000123063/jk_ff/xst/projnav.tmp"
+set -xsthdpdir "/home/punnag-maiti/Desktop/13000123063/jk_ff/xst"
+elaborate
+-ifn jk_ff.prj
+-ifmt mixed

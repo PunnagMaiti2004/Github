@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -o "/home/punnag-maiti/Desktop/13000123063/jk_ff/tb_jk_ff_isim_beh.exe" -prj "/home/punnag-maiti/Desktop/13000123063/jk_ff/tb_jk_ff_beh.prj" "work.tb_jk_ff" 
